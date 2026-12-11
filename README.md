@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Dogus
 
-<!--
-**dousbuke/dousbuke** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior backend engineer & software architect based in Istanbul, with 11+ years in payments, banking and gaming.
 
-Here are some ideas to get you started:
+🛠️ Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Backend: Java, Go, Python, Spring Boot
+- Architecture: Microservices, distributed systems, event-driven, DDD
+- Data & messaging: PostgreSQL, Redis, Cassandra, Kafka, RabbitMQ
+- Infra: AWS, Kubernetes, Docker, Terraform, Grafana, Prometheus
+
+## 📫 Find me
+
+- Most of my code lives on **[GitLab](https://gitlab.com/jolietjake)**
+- [LinkedIn](https://www.linkedin.com/in/dogus-buke-1bb6951b/)
+- dogusbuke@gmail.com
